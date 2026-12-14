@@ -1,0 +1,127 @@
+/* ==========================================================================
+   Dom RefBoard — Studio Neutral Design Tokens (Light & Dark)
+   Color-accurate neutral grays so artwork hues are never distorted.
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Canvas & Surfaces */
+  --canvas-bg: #161618;
+  --surface-floating: rgba(30, 30, 34, 0.86);
+  --surface-floating-solid: #1e1e22;
+  --surface-elevated: #27272c;
+  --surface-hover: rgba(255, 255, 255, 0.08);
+  --surface-active: rgba(255, 255, 255, 0.14);
+  --surface-pressed: rgba(255, 255, 255, 0.18);
+  --surface-backdrop: rgba(12, 12, 14, 0.84);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-divider: rgba(255, 255, 255, 0.09);
+
+  /* Typography & Iconography */
+  --text-primary: #ececef;
+  --text-secondary: #9898a2;
+  --text-muted: #686872;
+  --icon-primary: #e4e4e8;
+  --icon-secondary: #8e8e98;
+  --icon-active: #ffffff;
+
+  /* Selection & Semantic Status (restrained, studio-accurate) */
+  --selection-stroke: #e4e4e8;
+  --selection-fill: rgba(228, 228, 232, 0.09);
+  --selection-handle-bg: #161618;
+  --selection-handle-stroke: #f4f4f6;
+  --snap-guide: rgba(228, 228, 232, 0.42);
+
+  --status-synced: #4ade80;
+  --status-syncing: #fbbf24;
+  --status-local: #71717a;
+  --status-error: #f87171;
+  --danger-hover: rgba(248, 113, 113, 0.16);
+  --danger-text: #f87171;
+
+  /* Elevation */
+  --shadow-pill: 0 6px 24px rgba(0, 0, 0, 0.42), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-popover: 0 14px 38px rgba(0, 0, 0, 0.54), 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.65), 0 2px 10px rgba(0, 0, 0, 0.4);
+  --shadow-image: 0 6px 20px rgba(0, 0, 0, 0.34);
+
+  /* Spacing & Radii */
+  --radius-sm: 7px;
+  --radius-md: 11px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Control Sizing */
+  --btn-size: 32px;
+  --icon-size: 16px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 130ms;
+  --t-med: 210ms;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Canvas & Surfaces */
+  --canvas-bg: #f2f2f4;
+  --surface-floating: rgba(255, 255, 255, 0.88);
+  --surface-floating-solid: #ffffff;
+  --surface-elevated: #f7f7f9;
+  --surface-hover: rgba(0, 0, 0, 0.055);
+  --surface-active: rgba(0, 0, 0, 0.095);
+  --surface-pressed: rgba(0, 0, 0, 0.13);
+  --surface-backdrop: rgba(242, 242, 244, 0.86);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.16);
+  --border-divider: rgba(0, 0, 0, 0.08);
+
+  /* Typography & Iconography */
+  --text-primary: #18181b;
+  --text-secondary: #62626c;
+  --text-muted: #9898a2;
+  --icon-primary: #1f1f24;
+  --icon-secondary: #686872;
+  --icon-active: #09090b;
+
+  /* Selection & Semantic Status */
+  --selection-stroke: #18181b;
+  --selection-fill: rgba(24, 24, 27, 0.06);
+  --selection-handle-bg: #ffffff;
+  --selection-handle-stroke: #18181b;
+  --snap-guide: rgba(24, 24, 27, 0.34);
+
+  --status-synced: #16a34a;
+  --status-syncing: #d97706;
+  --status-local: #a1a1aa;
+  --status-error: #dc2626;
+  --danger-hover: rgba(220, 38, 38, 0.1);
+  --danger-text: #dc2626;
+
+  /* Elevation */
+  --shadow-pill: 0 6px 20px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-popover: 0 14px 36px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.06);
+  --shadow-modal: 0 24px 60px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-image: 0 4px 16px rgba(0, 0, 0, 0.09);
+}
+
+@media (pointer: coarse) {
+  :root,
+  [data-theme='dark'],
+  [data-theme='light'] {
+    --btn-size: 38px;
+    --icon-size: 18px;
+  }
+}

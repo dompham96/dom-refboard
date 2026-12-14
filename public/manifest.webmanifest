@@ -1,0 +1,17 @@
+{
+  "name": "Dom RefBoard",
+  "short_name": "RefBoard",
+  "description": "Minimalist infinite reference board for artists with Google Drive sync",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#171719",
+  "theme_color": "#171719",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
